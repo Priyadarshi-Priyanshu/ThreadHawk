@@ -1,0 +1,51 @@
+# ThreadHawk
+
+**High-performance Multi-threaded Task Scheduler in C++17**
+
+---
+
+## Overview
+
+**ThreadHawk** is a high-performance, multi-threaded task scheduler built in C++17, designed to efficiently manage and execute multiple tasks concurrently across CPU cores.  
+
+It demonstrates advanced C++ features, thread safety, concurrency control, task prioritization, and real-world system design principles. This project is ideal for showcasing **system-level programming, concurrency, and performance optimization skills**.
+
+---
+
+## Features
+
+- **Multi-threaded Execution:** Uses a thread pool to execute tasks concurrently.
+- **Thread-safe Task Queue:** Ensures safe addition and execution of tasks in a multi-threaded environment.
+- **Task Prioritization:** Supports high, medium, and low priority tasks.
+- **Dynamic Task Addition:** Add tasks at runtime without stopping the scheduler.
+- **Graceful Shutdown:** Safely stops all worker threads.
+- **Benchmarking:** Measure throughput and latency for task execution.
+- **Logging:** Optional logging of task execution for debugging and profiling.
+
+---
+
+## Key Concepts
+
+- **Concurrency:** Execute multiple tasks in parallel using worker threads.
+- **Thread Safety:** Implements mutexes, condition variables, and atomic operations.
+- **RAII & Modern C++:** Smart pointers, exception safety, and resource management.
+- **Task Scheduling:** Supports task priorities and future extension for dependencies.
+
+---
+
+## Getting Started
+
+### Requirements
+
+- C++17 compatible compiler (GCC 9+, Clang 10+, MSVC 2019+)
+- CMake 3.15+ (optional, recommended)
+- Linux / Windows / macOS
+
+### Build
+
+```bash
+git clone https://github.com/your-username/ThreadHawk.git
+cd ThreadHawk
+mkdir build && cd build
+cmake ..
+make
